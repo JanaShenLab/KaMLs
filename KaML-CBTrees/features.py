@@ -252,7 +252,7 @@ def coor_dat(a1rid, a2rid, d1rid, d2rid, resid, file):
     return A
 
 def bbh_dis(x1, y1, z1, x2, y2, z2):
-    xdis = x1 - y1 
+    xdis = x1 - x2 
     ydis = y1 - y2  
     zdis = z1 - z2
     return np.sqrt(xdis**2 + ydis**2 + zdis**2) 
